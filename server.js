@@ -51,7 +51,7 @@ const PAYMENT_TIMEOUT_MS = 120000;
 // ── Minimum contribution (editable from the admin page) ──────
 // Read from Firestore siteConfig/main via the public REST API (same doc the
 // browser already reads), cached for 30s. Falls back to the last known value.
-const FIREBASE_PROJECT_ID = 'birthday-2895d';
+const FIREBASE_PROJECT_ID = 'jassy-birthday';
 const DEFAULT_MIN_CONTRIBUTION = 50;
 let minContribCache = { value: DEFAULT_MIN_CONTRIBUTION, fetchedAt: 0 };
 
